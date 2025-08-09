@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Grupo Consultor Clase A | Tu aliado estratégico en seguros</title>
+
+  <!-- SEO -->
+  <meta name="description" content="Soluciones integrales en seguros y prevención de riesgos para personas y empresas. Membresías A+, vida, salud, daños, flotillas, D&O, ciber y más."/>
+  <link rel="canonical" href="https://clasea.com.mx/"/>
+  <meta name="theme-color" content="#111827"/>
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website"/>
+  <meta property="og:title" content="Grupo Consultor Clase A"/>
+  <meta property="og:description" content="El aliado estratégico que no sabías que necesitabas."/>
+  <meta property="og:url" content="https://clasea.com.mx/"/>
+  <meta property="og:image" content="https://images.unsplash.com/photo-1556761175-5973dc0f32e7?q=80&w=1200&auto=format&fit=crop"/>
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image"/>
+  <meta name="twitter:title" content="Grupo Consultor Clase A"/>
+  <meta name="twitter:description" content="Soluciones integrales en seguros y prevención de riesgos."/>
+  <meta name="twitter:image" content="https://images.unsplash.com/photo-1556761175-5973dc0f32e7?q=80&w=1200&auto=format&fit=crop"/>
+
+  <!-- Favicon (placeholder) -->
+  <link rel="icon" href="/favicon.ico"/>
+
+  <!-- Tailwind CSS (CDN) -->
+  <script src="https://cdn.tailwindcss.com/3.4.10"></script>
+
+  <!-- Google Fonts: Poppins -->
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Lucide Icons (pinned) -->
+  <script defer src="https://unpkg.com/lucide@0.469.0/dist/umd/lucide.min.js"></script>
+
+  <style>
+    body{font-family:'Poppins',sans-serif}
+    ::-webkit-scrollbar{width:8px}
+    ::-webkit-scrollbar-track{background:#111827}
+    ::-webkit-scrollbar-thumb{background:#FBBF24;border-radius:10px}
+    ::-webkit-scrollbar-thumb:hover{background:#F59E0B}
+    .fade-in-section{opacity:0;transform:translateY(20px);transition:opacity .6s ease-out, transform .6s ease-out}
+    .fade-in-section.is-visible{opacity:1;transform:translateY(0)}
+    @media (prefers-reduced-motion: reduce){
+      .fade-in-section{transition:none}
+      html{scroll-behavior:auto}
+    }
+    #chat-window{height:70vh;max-height:520px}
+    .focus-outline:focus{outline:2px solid #FBBF24; outline-offset:2px}
+  </style>
+</head>
+<body class="bg-gray-900 text-gray-200">
+  <a href="#main" class="sr-only focus:not-sr-only focus-outline absolute left-2 top-2 bg-amber-400 text-gray-900 px-3 py-1 rounded">Saltar al contenido</a>
+
+  <!-- Header -->
+  <header class="bg-gray-900/80 backdrop-blur-sm sticky top-0 z-50">
+    <nav class="container mx-auto px-6 py-4 flex justify-between items-center" aria-label="Principal">
+      <div class="text-2xl font-bold text-white" aria-label="Marca">
+        CLASE<span class="text-amber-400">A</span>
+      </div>
+      <div class="hidden md:flex items-center space-x-8">
+        <a href="#nosotros" class="hover:text-amber-400 transition-colors">Nosotros</a>
+        <a href="#servicios" class="hover:text-amber-400 transition-colors">Servicios</a>
+        <a href="#membresias" class="hover:text-amber-400 transition-colors">Membresías</a>
+        <a href="#contacto" class="bg-amber-400 text-gray-900 px-4 py-2 rounded-md font-semibold hover:bg-amber-500 transition-colors">Contáctanos</a>
+      </div>
+      <button id="menu-btn" class="md:hidden text-white focus-outline" aria-expanded="false" aria-controls="mobile-menu" aria-label="Abrir menú">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"/></svg>
+      </button>
+    </nav>
+    <!-- Mobile Menu -->
+    <div id="mobile-menu" class="hidden md:hidden bg-gray-800" role="dialog" aria-label="Menú">
+      <a href="#nosotros" class="block px-6 py-3 hover:bg-gray-700">Nosotros</a>
+      <a href="#servicios" class="block px-6 py-3 hover:bg-gray-700">Servicios</a>
+      <a href="#membresias" class="block px-6 py-3 hover:bg-gray-700">Membresías</a>
+      <a href="#contacto" class="block px-6 py-3 bg-amber-400 text-gray-900 font-semibold">Contáctanos</a>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <main id="main">
+    <section class="relative min-h-[80vh] flex items-center justify-center overflow-clip">
+      <img src="https://images.unsplash.com/photo-1556761175-5973dc0f32e7?q=80&w=1600&auto=format&fit=crop"
+           alt="" class="absolute inset-0 w-full h-full object-cover" fetchpriority="high" />
+      <div class="absolute inset-0 bg-black/70"></div>
+      <div class="relative text-center text-white px-6 py-20">
+        <h1 class="text-4xl md:text-6xl font-extrabold leading-tight mb-4">El aliado estratégico que no sabías que necesitabas</h1>
+        <p class="text-lg md:text-xl max-w-3xl mx-auto mb-8 text-gray-300">Soluciones integrales en seguros y prevención de riesgos, diseñadas para proteger lo que más te importa.</p>
+        <a href="#servicios" class="inline-block bg-amber-400 text-gray-900 px-8 py-3 rounded-md font-bold text-lg hover:bg-amber-500 transition-transform transform hover:scale-105 focus-outline">Descubre cómo</a>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
